@@ -1,6 +1,6 @@
 backend:
   name: github
-  repo: https://github.com/Summit-Head/my-blog
+  repo: Summit-Head/my-blog
   branch: main
 
 media_folder: public/uploads
