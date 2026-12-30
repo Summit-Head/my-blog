@@ -1,7 +1,7 @@
 ---
-title: blog
+title: blog number 1
 description: wowee
-pubDate: 2026-12-28T21:12:00
+pubDate: 2026-12-29T21:30:00
 heroImage: ''
 ---
 
